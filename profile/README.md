@@ -90,5 +90,5 @@ Explore PetSoccerOnline
 <p align="center">
 <strong>Keeping the game alive. Bringing players together.</strong>
 <br /><br />
-<sub>PetSoccerOnline is an unofficial, community-made fan project. It is not affiliated with, endorsed by, or sponsored by the original game's rights holders. Pet Soccer and its associated assets remain the property of their respective owners. The original game is not included.</sub>
+<sub>PetSoccerOnline is an unofficial, community-made fan project. It is not affiliated with, endorsed by, or sponsored by the original game's rights holders. Pet Soccer and its associated assets remain the property of their respective owners.</sub>
 </p>
